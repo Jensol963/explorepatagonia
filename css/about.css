@@ -1,0 +1,105 @@
+h2 {
+  font-size: 42px;
+  font-weight:normal;
+  text-align: center;
+  letter-spacing: normal;
+  margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}   
+
+p {
+  font-size: 14px;
+}
+
+/* Main grid layout */
+main {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+main > * {
+  background-color: #fafafa;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+main > div {
+  text-align:left;
+}
+
+main > div > a {
+  color: #ff5100;
+  font-size: 18px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-decoration: underline;
+}
+
+main > div > a:hover,
+main > div > a:focus
+main > div > a:active {
+  background-color: rgb(47, 47, 134);
+  color: #E3DFDE;
+  text-decoration: none;
+}
+
+main {
+  display: grid;
+  grid-template-areas:
+    "area1"
+    "area2"
+    "area3";
+  gap: 20px;
+  padding: 20px;
+}
+
+#container1{
+  background-color: #f0f0f0;
+  color: #333;
+  grid-area: area1;
+}
+
+#container2{
+  background-color: #f0f0f0;
+  color: #333;
+  grid-area: area2;
+}
+
+#container3{
+  background-color: #f0f0f0;
+  color: #333;
+  grid-area: area3;
+}
+
+figure {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+figcaption {
+  font-size: 15px;
+}
+
+@media only screen and (min-width: 992px) {
+  main {
+    grid-template-columns: auto auto;
+  }
+}

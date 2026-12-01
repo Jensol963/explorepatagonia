@@ -1,0 +1,62 @@
+#row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 12px;
+}
+
+.column {
+  text-align: center;
+  margin-top: 50px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
+
+/* Removes extra space around each figure and adds clean spacing between stacked photos */
+.column figure {
+  margin: 0 0 20px 0;
+}
+
+/* Removes any inline baseline gap on the link wrapping the image */
+.column figure a {
+  display: block;
+}
+
+.column img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  padding-bottom: 0;
+  display: block;
+}
+
+figcaption  { 
+  margin-top: 4px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;  
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #245c2a;        /* Matches your green navigation bar */
+  letter-spacing: 0.3px;
+}
+
+@media only screen and (min-width: 768px) {
+  .column {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 6px;
+  }
+
+  #row {
+    padding: 0 6px;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .column {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}

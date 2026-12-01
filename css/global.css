@@ -1,0 +1,204 @@
+/*this css covers all the pages in the website, it is used to set the default styles*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: rgb(4, 4, 57);
+    background-color: whitesmoke;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+/* Main content container (expands to keep footer at the bottom) */
+main {
+    flex: 1;
+    width: 100%;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+h1 {
+    font-family: garamond, sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    flex: 1; /* Allowsthe h1 to take up available space */
+}
+
+h2 {
+    font-family: garamond, sans-serif;
+    font-size: 36px ;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Default link styles for main content (outside header/footer) */
+main a {
+    color: brown;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+main a:hover {
+    color: #4B3C35;
+    text-decoration: underline;
+}
+
+/* Header styles */
+header {
+    background-color: #246328;;
+    color: #ffffff;
+    padding: 16px 32px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Footer styles */
+footer {
+    background-color: #246328;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    text-decoration: none;
+}
+
+footer a {
+    color: #FFE082;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #e0f2e1;
+}
+
+#hamburger_menu { /* (hidden on desktop, shown in the mobile media query) */
+    display: none;
+    cursor: pointer;
+    z-index: 1001; /* Keep the hamburger above other elements */
+    margin-left: 16px;
+}
+
+#hamburger_checkbox {
+    display: none; /* Hide the checkbox; the icon/label toggles it */
+}
+
+#hamburger_icon { /* Visible whenever its parent #hamburger_menu is visible */
+    display: block;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Hide text visually but keep it available to screen readers */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important; /* offset margin */
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important; /* prevent wrapping */
+  border: 0 !important; /* no border */
+}
+
+/* Navigation links */
+nav {
+    display: flex;
+    gap: 32px;
+    justify-content: flex-end;
+    flex: none;
+}
+
+/* Menu link styles */
+nav a {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: all .3s ease;
+}
+
+nav a:hover {
+    background: rgb(25, 25, 104);
+    color: whitesmoke;
+}
+
+nav a.active_nav {
+    background: #474747;
+    color: whitesmoke;
+}
+
+/* mobile menu styles upto 768px */
+@media only screen and (max-width: 768px) {
+    #hamburger_menu {
+        display:block; /* Show the hamburger menu on smaller screens */
+    }
+
+nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #246328;
+    flex-direction: column;
+    gap: 16px;
+    width: 200px;
+    border-radius: 0 0 8px 8px;
+    display: none; /* Hide the menu by default */
+}
+
+#hamburger_checkbox:checked ~ nav {
+    display: flex; /* Show the menu when the checkbox is checked */
+}
+
+nav a {
+    padding: 16px; /* Adjust padding for mobile menu items */
+    border-radius: 0%; /* Remove border radius for mobile menu items */
+    font-size: 20px;
+    text-align: center;
+    }
+}

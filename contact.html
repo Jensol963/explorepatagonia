@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--this fits the page to the screen-->
+    <meta name="description" content="Chilean Patagonia"><!-- search engine summary-->
+    <title>Explore Patagonia</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <header>
+        <h1>Explore Patagonia - Nature's Paradise</h1>
+        <input type="checkbox" id="hamburger_checkbox">
+        <label for="hamburger_checkbox" id="hamburger_menu">
+            <img src="images/hamburger_checkbox.svg" id="hamburger_icon" alt="Menu" width="30" height="30">
+            <span class="sr-only"> Toggle navigation </span> <!--this is for screen readers only-->
+        </label>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="photos.html">Photos</a>
+            <a href="about.html">About</a>
+            <a class="active_nav" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <form>
+        <h2>Join the adventure!</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Enter your message here"></textarea>
+
+        <div style="text-align: center; margin-top: 24px;">
+            <button type="submit" style="display: inline-block; margin: 0;">Send message</button>
+        </div>
+        
+    </form>
+
+    <section id="contact_info">
+        <h3>Contact Us</h3>
+        <p>Phone: 0412 345 678</p>
+        <p>Email: info@explorepatagonia.com</p>
+    </section>
+
+    <footer>
+        This work is licensed under <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a>
+        <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+    </footer>
+
+</body>
+</html>
+
+    
